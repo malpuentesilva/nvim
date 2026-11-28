@@ -33,9 +33,10 @@
         {
           imports = [ wlib.wrapperModules.neovim ];
 
-          options.devProfile = lib.mkEnableOption {
+          options.devProfile = lib.mkOption {
             description = "pure vs impure path for the config files";
             default = false;
+            type = lib.types.bool;
           };
 
           config = {
