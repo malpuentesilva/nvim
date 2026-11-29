@@ -1,7 +1,7 @@
 vim.g.mapleader = " "
 
-require ('plugins.conform')
-require ('plugins.lsp')
+require("plugins.conform")
+require("plugins.lsp")
 
 vim.cmd("colorscheme  catppuccin")
 
@@ -16,6 +16,6 @@ vim.opt.clipboard = "unnamedplus"
 
 -- reload nvim config
 vim.keymap.set("n", "<Leader>r", function()
-  vim.cmd("w")
-  vim.cmd("luafile %")
+	vim.cmd("w")
+	vim.cmd("luafile %")
 end)

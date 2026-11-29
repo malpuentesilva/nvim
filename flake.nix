@@ -74,6 +74,13 @@
                 nixfmt
               ];
             };
+            specs.lua = {
+              data = null;
+              runtimePkgs = with pkgs; [
+                stylua
+                lua-language-server
+              ];
+            };
           };
         }
       );
