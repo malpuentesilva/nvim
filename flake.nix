@@ -65,6 +65,8 @@
             specs.general = {
               data = with pkgs.vimPlugins; [
                 conform-nvim
+                blink-cmp
+                nvim-lspconfig
               ];
             };
             specs.nix = {

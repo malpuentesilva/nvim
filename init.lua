@@ -2,17 +2,18 @@ vim.g.mapleader = " "
 
 require("plugins.conform")
 require("plugins.lsp")
+require("plugins.blink")
 
 vim.cmd("colorscheme  catppuccin")
 
-vim.opt.scrolloff = 5
+vim.o.scrolloff = 5
 
 -- tab settings
-vim.opt.tabstop = 4
-vim.opt.shiftwidth = 4
-vim.opt.expandtab = true
+vim.o.tabstop = 4
+vim.o.shiftwidth = 4
+vim.o.expandtab = true
 
-vim.opt.clipboard = "unnamedplus"
+vim.o.clipboard = "unnamedplus"
 
 -- reload nvim config
 vim.keymap.set("n", "<Leader>r", function()
