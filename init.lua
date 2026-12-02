@@ -14,6 +14,12 @@ vim.o.shiftwidth = 4
 vim.o.expandtab = true
 
 vim.o.clipboard = "unnamedplus"
+vim.o.number = true
+
+vim.o.ignorecase = true
+vim.o.hlsearch = true
+vim.o.smartcase = true
+vim.o.incsearch = true
 
 -- reload nvim config
 vim.keymap.set("n", "<Leader>r", function()

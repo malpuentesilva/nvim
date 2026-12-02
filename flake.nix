@@ -83,6 +83,12 @@
                 lua-language-server
               ];
             };
+            specs.c = {
+              data = null;
+              runtimePkgs = with pkgs; [
+                clang-tools
+              ];
+            };
           };
         }
       );
