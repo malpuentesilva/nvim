@@ -87,6 +87,7 @@
               data = null;
               runtimePkgs = with pkgs; [
                 clang-tools
+                gcc
               ];
             };
           };
