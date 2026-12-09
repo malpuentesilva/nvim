@@ -105,5 +105,12 @@
           { config.devProfile = true; }
         ];
       };
+
+      nixosModules.default = {
+        environment.systemPackages = [
+          self.packages.${pkgs.stdenv.hostPlatform.system}.default
+          pkgs.gcc
+        ];
+      };
     };
 }

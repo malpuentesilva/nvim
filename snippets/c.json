@@ -1,0 +1,14 @@
+{
+  "main": {
+    "prefix": "main",
+    "body": [
+      "#include <stdio.h>",
+      "#include <stdlib.h>",
+      "",
+      "int main(void) {",
+      "\t${1:xyz}",
+      "\texit(0);",
+      "}"
+    ]
+  }
+}
