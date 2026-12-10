@@ -67,7 +67,15 @@
                 conform-nvim
                 blink-cmp
                 nvim-lspconfig
+                (nvim-treesitter.withPlugins (
+                  p: with p; [
+                    c
+                    lua
+                    nix
+                  ]
+                ))
               ];
+              runtimePkgs = with pkgs; [ tree-sitter ];
             };
             specs.nix = {
               data = null;
@@ -87,6 +95,7 @@
               data = null;
               runtimePkgs = with pkgs; [
                 clang-tools
+                # is this runtime?
                 gcc
               ];
             };

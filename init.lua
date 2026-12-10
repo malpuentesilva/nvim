@@ -3,6 +3,7 @@ vim.g.mapleader = " "
 require("plugins.conform")
 require("plugins.lsp")
 require("plugins.blink")
+require("config.autocmds")
 
 vim.cmd("colorscheme  catppuccin")
 
@@ -21,6 +22,7 @@ vim.o.hlsearch = true
 vim.o.smartcase = true
 vim.o.incsearch = true
 
+vim.o.foldlevelstart = 99
 -- reload nvim config
 vim.keymap.set("n", "<Leader>r", function()
 	vim.cmd("w")
