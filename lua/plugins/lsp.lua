@@ -57,6 +57,12 @@ vim.lsp.config("lua_ls", {
 	},
 })
 
+vim.lsp.config("clangd", {
+	init_options = {
+		fallbackFlags = { "--std=c23" },
+	},
+})
+
 vim.lsp.enable("nixd")
 vim.lsp.enable("lua_ls")
 vim.lsp.enable("clangd")
